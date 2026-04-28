@@ -1,0 +1,27 @@
+def menu():
+    print("MENU")
+    print("1 : opcion 1")
+    print("2 : opcion 2")
+    print("3 : salir")
+    opcionElegida = int(input("Opcion: "))
+    return opcionElegida
+
+def confirmarSalir ():
+    respuesta = input("¿Estas seguro de salir (si/no): ")
+    return respuesta.lower()
+
+while True:
+    elegida = menu()
+    if elegida == 1:
+        print("Elegiste la opcion UNO")
+    elif elegida == 2:
+        print("Elegiste la opcion DOS")
+    elif elegida == 3:
+        if confirmarSalir() == "si":
+            print("Saliendo...")
+            break
+        else:
+            print("Volviendo al menu..")
+    else:
+        print("Opcion no valida")
+        
